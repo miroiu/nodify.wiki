@@ -1,5 +1,5 @@
-| [English](https://github.com/WYihei/nodify/wiki/Home) |
-| ----------------------------------------------------- |
+| [English](https://github.com/WYihei/nodify/wiki/Home) | [简体中文](https://github.com/WYihei/nodify/wiki/主页) |
+| ----------------------------------------------------- | ------------------------------------------------------ |
 
 ---
 
