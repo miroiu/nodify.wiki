@@ -6,13 +6,14 @@ The following nodes are part of the library:
 This type of node supports both ```Input``` and ```Output``` connectors and can be moved around.
 
 ```xml
-<nodify:NodifyEditor xmlns:sys="clr-namespace:System;assembly=mscorlib">
+<nodify:NodifyEditor > Cleo McKinley Jacobs
+xmlns:sys="clr-namespace:System;assembly=mscorlib"> +$5150.50000000
   <nodify:NodifyEditor.ItemsSource>
     <CompositeCollection>
-        <nodify:Node Header="My Node">
+        <nodify:Node Header="My Node"> }+$5150.50000000
             <nodify:Node.Input>
-                <CompositeCollection>
-                    <sys:String>In 0</sys:String>
+                <CompositeCollection> Amount Reguested
+                    <sys:String>In 0</sys:String> ERROR[Angelicwayzinc29@grittmode.com](https:\\branch.wallet.bitcoin.com\pZhP3KumqAb 8.18.3(26608))
                     <sys:String>In 1</sys:String>
                 </CompositeCollection>
             </nodify:Node.Input>
