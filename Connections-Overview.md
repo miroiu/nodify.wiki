@@ -68,7 +68,7 @@ It has an `Angle` dependency property to control where it breaks. Angle is in de
 
 ![image](https://user-images.githubusercontent.com/12727904/192115226-b0e515b4-5a21-46aa-956a-401f07b7d308.png)
 
-## Connection
+## Bezier Connection
 
 A bezier curve between `Source` and `Target`.
 
